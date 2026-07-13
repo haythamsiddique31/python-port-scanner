@@ -12,11 +12,11 @@ A lightweight TCP port scanner built in Python for educational purposes and auth
 
 \- Scan individual hosts for open TCP ports
 
-\- Customizable port ranges
+\- Customisable port ranges
 
-\- Identifies common services by port number
+\- Identifies common services by the specific port numbers (!)
 
-\- Clean CLI output with scan timestamps
+\- Clean CLI output with scan timestamps - viable overtime
 
 
 
